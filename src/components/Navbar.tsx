@@ -26,10 +26,10 @@ function NavLink({
     <Link
       href={href}
       onClick={onClick}
-      className={`group relative text-sm font-medium tracking-wide text-zinc-600 transition-colors duration-200 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-50 ${className}`}
+      className={`group relative text-sm font-medium tracking-wide text-sage-700 transition-colors duration-200 hover:text-sage-900 ${className}`}
     >
       {label}
-      <span className="absolute -bottom-1 left-0 h-px w-0 bg-zinc-900 transition-all duration-300 group-hover:w-full dark:bg-zinc-50" />
+      <span className="absolute -bottom-1 left-0 h-px w-0 bg-tan-500 transition-all duration-300 group-hover:w-full" />
     </Link>
   );
 }
@@ -47,7 +47,7 @@ export default function Navbar() {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-zinc-200/80 bg-white/80 backdrop-blur-md dark:border-zinc-800/80 dark:bg-black/80">
+    <header className="sticky top-0 z-50 w-full border-b border-sage-200/80 bg-tan-50/85 backdrop-blur-md">
       <nav
         className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8"
         aria-label="Main navigation"
@@ -55,7 +55,7 @@ export default function Navbar() {
         <Link
           href="#home"
           onClick={closeMenu}
-          className="text-lg font-semibold tracking-tight text-zinc-900 transition-opacity duration-200 hover:opacity-70 dark:text-zinc-50"
+          className="text-lg font-semibold tracking-tight text-sage-900 transition-opacity duration-200 hover:opacity-70"
         >
           Mekdes Merga
         </Link>
@@ -70,7 +70,7 @@ export default function Navbar() {
 
         <button
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-md text-zinc-700 transition-colors duration-200 hover:bg-zinc-100 hover:text-zinc-900 md:hidden dark:text-zinc-300 dark:hover:bg-zinc-800 dark:hover:text-zinc-50"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-md text-sage-700 transition-colors duration-200 hover:bg-sage-100 hover:text-sage-900 md:hidden"
           aria-expanded={isOpen}
           aria-controls="mobile-menu"
           aria-label={isOpen ? "Close menu" : "Open menu"}
@@ -107,7 +107,7 @@ export default function Navbar() {
 
       <div
         id="mobile-menu"
-        className={`overflow-hidden border-t border-zinc-200/80 transition-all duration-300 ease-in-out md:hidden dark:border-zinc-800/80 ${
+        className={`overflow-hidden border-t border-sage-200/80 bg-tan-50/95 transition-all duration-300 ease-in-out md:hidden ${
           isOpen ? "max-h-80 opacity-100" : "max-h-0 opacity-0"
         }`}
       >
